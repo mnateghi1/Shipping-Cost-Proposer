@@ -1,4 +1,10 @@
 Problem details.md
+
+# Environment variables and secrets
 .env
+
+# Python virtual environment
+.venv
+
 .obsidian
 .vscode

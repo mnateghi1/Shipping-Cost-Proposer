@@ -1,0 +1,13 @@
+{
+  "weight": 2500,
+  "items_count": 2,
+  "base_city": "Tehran",
+  "destination_city": "Tehran",
+  "destination_region": "جنت‌آباد",
+  "destination_zone": 5,
+  "product_category": "Laptop",
+  "shipping_date": "2026-12-01",
+  "package_count": 1,
+  "carrier_name": "Tipax",
+  "service_type": "Normal"
+}
