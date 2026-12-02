@@ -1,0 +1,13 @@
+{
+  "run_started_utc": "2026-12-02T10:00:54.226459+00:00",
+  "rows": 3001,
+  "new_rows_imported": 0,
+  "train_rows": 2400,
+  "validation_rows": 601,
+  "candidate_validation_mae": 17042.43162513044,
+  "candidate_validation_rmse": 21679.589217617766,
+  "candidate_validation_r2": 0.8776580433320452,
+  "current_model_version": "v1.0.0",
+  "current_model_validation_mae": 16639.628981164322,
+  "promoted": false
+}

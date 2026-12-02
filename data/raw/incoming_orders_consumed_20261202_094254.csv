@@ -1,0 +1,2 @@
+order_id,weight,items_count,base_city,destination_city,destination_region,destination_zone,product_category,shipping_date,package_count,carrier_name,service_type,shipping_cost,real_cost
+ATR-003001,1700,2,Tehran,Hamedan,,,Accessory,2026-05-23,1,Post,Normal,122477,140529

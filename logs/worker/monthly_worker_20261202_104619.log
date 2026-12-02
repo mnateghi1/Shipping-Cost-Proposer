@@ -1,0 +1,8 @@
+2026-12-02 10:46:19,491 | INFO | Monthly CSV worker started. Project root: C:\Users\Atramart\Desktop\Projects\Practical-AI-Delivery-Cost
+2026-12-02 10:46:19,634 | INFO | Current model version: v1.0.0 | Current MAE: 16639.6290
+2026-12-02 10:46:19,635 | INFO | Candidate MAE: 17042.4316 | Promote: False
+2026-12-02 10:46:19,651 | INFO | Candidate model saved: C:\Users\Atramart\Desktop\Projects\Practical-AI-Delivery-Cost\models\trained\v1.0.1\real_cost_pipeline.joblib
+2026-12-02 10:46:19,651 | WARNING | Candidate was not promoted. Current production model remains: v1.0.0
+2026-12-02 10:46:19,652 | INFO | Metrics: {'run_started_utc': '2026-12-02T07:16:19.491928+00:00', 'rows': 3001, 'new_rows_imported': 0, 'train_rows': 2400, 'validation_rows': 601, 'candidate_validation_mae': 17042.43162513044, 'candidate_validation_rmse': 21679.589217617766, 'candidate_validation_r2': 0.8776580433320452, 'current_model_version': 'v1.0.0', 'current_model_validation_mae': 16639.628981164322, 'promoted': False}
+2026-12-02 10:46:19,652 | INFO | Metrics saved: C:\Users\Atramart\Desktop\Projects\Practical-AI-Delivery-Cost\logs\worker\metrics_20261202_104619.json
+2026-12-02 10:46:19,652 | INFO | Worker completed successfully
